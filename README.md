@@ -6,7 +6,7 @@
 </picture>
 </p>
 
-I'm **Easin Arafat**. By day I do application security at Startise, on xCloud. The rest of the time I run a fleet of Claude Code and Codex agents from [TermStream](https://ts.arafatops.com), the best thing I've built. They write most of my code. They also tell me it's finished, cheerfully, whether or not it is.
+I'm **Easin Arafat**, an Application Security Engineer at Startise, working on xCloud. I run a fleet of Claude Code and Codex agents from [TermStream](https://ts.arafatops.com), the best thing I've built. They write most of my code. They also tell me it's finished, cheerfully, whether or not it is.
 
 So I stopped listening and built a door. Nothing reaches `main` because an agent said so.
 
