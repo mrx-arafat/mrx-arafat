@@ -6,9 +6,9 @@
 </picture>
 </p>
 
-I'm **Easin Arafat**, an Application Security Engineer at Startise, working on xCloud. I run a fleet of Claude Code and Codex agents from [TermStream](https://ts.arafatops.com), the best thing I've built. They write most of my code. They also tell me it's finished, cheerfully, whether or not it is.
+I'm **Easin Arafat**, an Application Security Engineer at Startise, working on xCloud, who is building [TermStream](https://ts.arafatops.com) and [Yoke](https://github.com/mrx-arafat/yoke). I run a fleet of Claude Code and Codex agents for most of my engineering, and I build the tools that let me trust what it ships. If it cannot survive production, it does not get to impress me.
 
-So I stopped listening and built a door. Nothing reaches `main` because an agent said so.
+Nothing reaches `main` because an agent said so.
 
 ## Lies my agents told me
 
