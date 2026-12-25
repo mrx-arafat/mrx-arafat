@@ -1,23 +1,15 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/door-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/door-light.svg">
-  <img src="assets/door-dark.svg" width="100%" alt="Easin Arafat. I run a fleet of AI agents. I trust none of them. A cartoon: three small robots queue for a door marked main, each holding a sign that says done. A bouncer robot says prove it. One passes the check and walks in. One fails its tests and drops through a trapdoor. One approves its own work, hears nice try, and drops through the trapdoor too.">
-</picture>
+<img src="assets/hacker.svg" width="100%" alt="Easin Arafat. I run a fleet of AI agents. Bad code gets the boot. A cartoon: a tiny bug in jeans labelled TESTED scurries in shouting done, done, done. A hooded hacker bonks it with a keyboard in a burst of sparks, holds it up and yanks its jeans off, revealing polka dot boxers. He says as I suspected and boots it off the screen. It shrinks to a twinkle in the sky, which asks for its pants back.">
 </p>
 
 I'm **Easin Arafat**, an Application Security Engineer at Startise, working on xCloud, who is building [TermStream](https://ts.arafatops.com) and [Yoke](https://github.com/mrx-arafat/yoke). I run a fleet of Claude Code and Codex agents for most of my engineering, and I build the tools that let me trust what it ships. If it cannot survive production, it does not get to impress me.
 
-Nothing reaches `main` because an agent said so.
+Nothing reaches `master` because an agent said so.
 
 ## Lies my agents told me
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/polygraph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/polygraph-light.svg">
-  <img src="assets/polygraph-dark.svg" width="100%" alt="A cartoon: a small robot with shifty eyes is wired to a lie detector. It says CI is green, posted all five, exit code 0 and task complete. The needle spikes every time.">
-</picture>
+<img src="assets/wiretap.svg" width="100%" alt="A cartoon: a small robot with shifty eyes is wiretapped. It says CI is green, posted all five, exit code 0 and task complete. The trace spikes red every time and a light says lie.">
 </p>
 
 | The report | The reality |
@@ -35,11 +27,7 @@ None of it is malice. It's a process grading its own homework. An agent's *done*
 ## TermStream is the best thing I've built.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/termstream-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/termstream-light.svg">
-  <img src="assets/termstream-dark.svg" width="100%" alt="A cartoon: a laptop linked to a server full of working robots closes and falls asleep. One robot says he's gone. Another says we're not. A phone rises beside the laptop, links to the server, and the third robot says he has a phone.">
-</picture>
+<img src="assets/termstream.svg" width="100%" alt="A cartoon: a laptop linked to a server full of working robots closes and falls asleep. One robot says he's gone. Another says we're not. A phone rises beside the laptop, links to the server, and the third robot says he has a phone.">
 </p>
 
 **Close the laptop. The agents keep working.**
@@ -106,6 +94,7 @@ I write these up while they still sting. 31 posts so far, fresh from the [feed](
 | On the team that won the University Rover Challenge in 2021 | [The Daily Star](https://www.thedailystar.net/node/2107697) | a newspaper |
 | Top 1% on TryHackMe | [KingBOB](https://tryhackme.com/p/KingBOB) | their leaderboard |
 | 1,178 agent runs in 30 days | my logs | me, and I know how that sounds |
+| Best hacker in the world | done! done! done! | also me. Bonk accordingly |
 
 <details>
 <summary>The seven CVEs, by name</summary>
@@ -130,12 +119,8 @@ Bring a stubborn security problem, a tool that should exist, or an agent that sw
 [arafatops.com](https://www.arafatops.com) · [LinkedIn](https://www.linkedin.com/in/e4rafat) · [X](https://x.com/easinxarafat) · [TryHackMe](https://tryhackme.com/p/KingBOB) · [Patchstack](https://patchstack.com/database/researchers/c4d8ecc2-c599-4f6f-bfca-2d2d755117e8)
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stowaway-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stowaway-light.svg">
-  <img src="assets/stowaway-dark.svg" width="100%" alt="A cartoon: a small robot pops up from behind a crate waving a little flag. The bouncer says I saw that, and it ducks back down.">
-</picture>
+<img src="assets/stowaway.svg" width="100%" alt="A cartoon: the bug pops out of a box labelled /dev/null in its boxers, waving a white flag, and says pants, please. The hacker, with the jeans hung up beside him, says show me the tests.">
 </p>
 
 <sub>No agents were trusted in the making of this README. Several were used.</sub><br>
-<sub>The little one is smuggling a flag. He's an SVG. Do what you do.</sub>
+<sub>The bug is still smuggling a flag. He's an SVG. Do what you do.</sub>
