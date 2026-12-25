@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """BONK cut: banner and footer. Usage: gen_bonk.py <assets_dir>"""
-import base64, math, random, sys
+import base64, math, random, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import gen_hack as g, gen_kick as k
 from gen_hack import XB, B, HCSS, bubble, rain, wrap, Sheet, n, C
 tx = g._text
 C.update(jean="#4C86FF", jean2="#2F5FCB")
+LINE1, LINE2 = "Hacker. Builder.", "Part-time philosopher."
+PACE = .87  # below 1 plays faster
 Z = 1.45   # the bug's size
 
 def raw(S, frames, rest):
@@ -108,7 +110,7 @@ def hero():
     L.append(r)
     a, w = tx(XB, "root@arafat:~#", 13, 30, 48, "green"); L.append(a)
     L.append(tx(B, "whoami", 13, 30 + w + 8, 48, "ink")[0]); L.append(tx(B, "Easin Arafat / appsec at Startise / builds TermStream and Yoke", 12, 30, 70, "muted")[0])
-    h1, _ = XB.outline("I run a fleet of AI agents.", 42, 28, 122, tracking=-.4); h2, hw = XB.outline("Bad code gets the boot.", 42, 28, 172, tracking=-.4)
+    h1, _ = XB.outline(LINE1, 42, 28, 122, tracking=-.4); h2, hw = XB.outline(LINE2, 42, 28, 172, tracking=-.4)
     defs += '<path id="h" d="%s"/><path id="h2" d="%s"/><clipPath id="s1"><path d="M0 92H760V104H0Z M0 146H760V157H0Z"/></clipPath><clipPath id="s2"><path d="M0 110H760V122H0Z M0 162H760V175H0Z"/></clipPath>' % (h1, h2)
     L.append('<use href="#h" fill="[[ink]]"/><use href="#h2" fill="[[green]]"/><rect class="cur" x="%s" y="140" width="20" height="36" fill="[[green]]"/>' % n(28 + hw + 10))
     for cls, col, d in [("gl1", "red", 1), ("gl2", "cyan", -1)]:
@@ -228,12 +230,15 @@ def hero():
         P.append('<g class="%s">%s</g>' % (c, word(s_, size, fill)))
     rnd = random.Random(9)
     def sparks(t, x, y, num, dist):
+        ds = {c: "" for c in ("amber", "ink", "green")}
         for i in range(num):
-            a = i / num * 2 * math.pi + rnd.uniform(-.1, .1); d = dist * rnd.uniform(.75, 1.2); deg = math.degrees(a)
-            c = S.move([(0, dict(x=x, y=y, r=deg, s=.4, o=0)), (t - .01, dict()), (t, dict(o=1), "cubic-bezier(.1,.7,.3,1)"), (t + .32, dict(x=x + math.cos(a) * d, y=y + math.sin(a) * d, s=1)), (t + .46, dict(s=.2, o=0)), (TT, dict(x=x, y=y, s=.4))], dict(x=x, y=y, o=0))
-            P.append('<g class="%s"><path d="M-13 0 L0 -2.6 L15 0 L0 2.6 Z" fill="[[%s]]"/></g>' % (c, ["amber", "ink", "green"][i % 3]))
+            a = i / num * 2 * math.pi + rnd.uniform(-.1, .1); d = dist * rnd.uniform(.75, 1.2)
+            pt = lambda u, v: "%s %s" % (n(math.cos(a) * u - math.sin(a) * v), n(math.sin(a) * u + math.cos(a) * v))
+            ds[["amber", "ink", "green"][i % 3]] += "M%sL%sL%sL%sZ" % (pt(d - 13, 0), pt(d, -2.6), pt(d + 15, 0), pt(d, 2.6))
+        c = S.move([(0, dict(x=x, y=y, s=.15, o=0)), (t - .01, dict()), (t, dict(o=1), "cubic-bezier(.1,.7,.3,1)"), (t + .32, dict(s=1, r=6)), (t + .46, dict(s=1.12, o=0)), (TT, dict(s=.15, r=0))], dict(x=x, y=y, o=0))
+        P.append('<g class="%s">%s</g>' % (c, "".join('<path d="%s" fill="[[%s]]"/>' % (v, k_) for k_, v in ds.items())))
     sparks(BO, BX + 6, head, 16, 112)
-    for i in range(12):                 # keycaps leaving the keyboard
+    for i in range(8):                  # keycaps leaving the keyboard
         x, y = BX + rnd.uniform(-10, 30), head - 6; dx, dy = rnd.uniform(-150, 90), rnd.uniform(-90, -30)
         c = S.move([(0, dict(x=x, y=y, o=0)), (BO - .01, dict()), (BO, dict(o=1), "cubic-bezier(.2,.7,.5,1)"), (BO + .35, dict(x=x + dx * .6, y=y + dy, r=rnd.randint(-300, 300)), "ease-in"), (BO + .85, dict(x=x + dx, y=GY - 5)), (BO + 1.5, dict()), (BO + 1.8, dict(o=0)), (TT, dict(x=x, y=y, r=0))], dict(x=x, y=y, o=0))
         P.append('<g class="%s"><rect x="-6" y="-6" width="12" height="12" rx="2.5" fill="[[ink]]"/><g transform="translate(-3.6 4.2) scale(.92)"><use href="#g%d" fill="[[eye]]"/></g></g>' % (c, rnd.randrange(16)))
@@ -278,7 +283,8 @@ def hero():
 @keyframes g2{0%,100%{opacity:0}71.4%{opacity:1}72%{opacity:0}77.4%{opacity:1}78.6%{opacity:0}79.4%{opacity:1}80.6%{opacity:0}}
 .heyes{animation:he 14s ease-in-out 10}@keyframes he{0%,15%{transform:translate(0,0)}22%,48%{transform:translate(-3px,3px)}55%,75%{transform:translate(-4px,0)}80%,95%{transform:translate(-4px,-2px)}100%{transform:translate(0,0)}}
 """
-    return wrap(W, H, "Easin Arafat: I run a fleet of AI agents. Bad code gets the boot.",
+    css = re.sub(r'(\s)(14|7)s\b', lambda m: m[1] + n(float(m[2]) * PACE) + 's', css)
+    return wrap(W, H, "Easin Arafat: Hacker. Builder. Part-time philosopher.",
         "A cartoon over falling hex code. A tiny bug in jeans labelled TESTED scurries in shouting done, done, done and holds up broken code. A hooded hacker bonks it with a keyboard in a burst of sparks, lifts it by the antennae and yanks its jeans off, revealing polka dot boxers. He says as I suspected and boots it off the screen. It shrinks to a twinkle in the sky, which asks for its pants back.",
         css, defs, "\n".join(L) + '<g class="%s">%s</g>' % (shake, "\n".join(P)))
 

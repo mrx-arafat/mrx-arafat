@@ -1,5 +1,5 @@
 <p>
-<img src="assets/hacker.svg" width="100%" alt="Easin Arafat. I run a fleet of AI agents. Bad code gets the boot. A cartoon: a tiny bug in jeans labelled TESTED scurries in shouting done, done, done. A hooded hacker bonks it with a keyboard in a burst of sparks, holds it up and yanks its jeans off, revealing polka dot boxers. He says as I suspected and boots it off the screen. It shrinks to a twinkle in the sky, which asks for its pants back.">
+<img src="assets/hacker.svg" width="100%" alt="Easin Arafat. Hacker. Builder. Part-time philosopher. A cartoon: a tiny bug in jeans labelled TESTED scurries in shouting done, done, done. A hooded hacker bonks it with a keyboard in a burst of sparks, holds it up and yanks its jeans off, revealing polka dot boxers. He says as I suspected and boots it off the screen. It shrinks to a twinkle in the sky, which asks for its pants back.">
 </p>
 
 I'm **Easin Arafat**, an Application Security Engineer at Startise, working on xCloud, who is building [TermStream](https://ts.arafatops.com) and [Yoke](https://github.com/mrx-arafat/yoke). I run a fleet of Claude Code and Codex agents for most of my engineering, and I build the tools that let me trust what it ships. If it cannot survive production, it does not get to impress me.

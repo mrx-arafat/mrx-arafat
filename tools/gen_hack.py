@@ -40,25 +40,23 @@ def bubble(s, fill="bubble", ink="onbubble", size=13, shift=0.0):
 gf.bubble = bubble
 
 HEX = "0123456789ABCDEF$#{}<>/;"
-def rain(W, H, seed, op, step=19, mask=""):
-    """Falling hex. Glyphs are defined once and reused."""
+def rain(W, H, seed, op, step=44, mask=""):
+    """Falling hex, kept cheap: each column is three flat paths and one transform."""
     rnd = random.Random(seed)
     defs = "".join('<path id="g%d" d="%s"/>' % (i, B.outline(ch, 13)[0]) for i, ch in enumerate(HEX))
-    css, cols = [".r{animation:rain 7s linear 18}@keyframes rain{from{transform:translateY(-10px)}to{transform:translateY(%dpx)}}" % (H + 180)], []
-    for k, x in enumerate(range(8, W - 8, step)):
-        m, dur = rnd.randint(6, 11), rnd.uniform(5, 10)
-        L = m * 16
-        rest = rnd.randint(0, H)
-        gl = "".join('<use href="#g%d" y="%d" opacity="%s"%s/>' % (rnd.randrange(len(HEX)), -16 * j, n(1 if j == 0 else .75 * (1 - j / m)),
-                     ' fill="[[ink]]"' if j == 0 else "") for j in range(m))
-        cols.append('<g transform="translate(%d 0)"><g class="r r%d">%s</g></g>' % (x, k, gl))
-        css.append(".r%d{transform:translateY(%dpx);animation-duration:%ss;animation-delay:-%ss;animation-iteration-count:%d}"
-                   % (k, rest, n(dur), n(rnd.uniform(0, dur)), round(132 / dur)))
-    return defs, "\n".join(css), '<g fill="[[green]]" opacity="%s"%s>%s</g>' % (op, mask, "".join(cols))
+    op = min(op, .42)
+    css, cols = [".r{animation:rain 7s linear 18}@keyframes rain{from{transform:translateY(-10px)}to{transform:translateY(%dpx)}}" % (H + 150)], []
+    for k, x in enumerate(range(12, W - 8, step)):
+        x += rnd.randint(-9, 9); m, dur = rnd.randint(6, 9), rnd.uniform(4.5, 8.5)
+        g = [B.outline(rnd.choice(HEX), 13, 0, -16 * q)[0] for q in range(m)]
+        parts = [(g[:1], "ink", op), (g[1:m // 2], "green", op * .62), (g[m // 2:], "green", op * .28)]
+        cols.append('<g transform="translate(%d 0)"><g class="r r%d">%s</g></g>' % (x, k, "".join('<path d="%s" fill="[[%s]]" fill-opacity="%s"/>' % ("".join(a), f, n(o)) for a, f, o in parts)))
+        css.append(".r%d{transform:translateY(%dpx);animation-duration:%ss;animation-delay:-%ss;animation-iteration-count:%d}" % (k, rnd.randint(20, H), n(dur), n(rnd.uniform(0, dur)), round(130 / dur)))
+    return defs, "\n".join(css), "".join(cols)
 
-SCAN = '<pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.4" fill="#000" opacity=".15"/></pattern>'
+SCAN = ""
 def scan(W, H):
-    return '<rect x="1" y="1" width="%d" height="%d" rx="13" fill="url(#sl)"/>' % (W - 2, H - 2)
+    return '<path d="%s" fill="#000" fill-opacity=".17"/>' % "".join("M1 %dH%dV%dH1Z" % (y, W - 1, y + 1) for y in range(3, H - 2, 4))
 
 def hacker(angry="", eyes="heyes"):
     """Hooded operator behind a laptop. Origin: floor, centre of the desk."""
