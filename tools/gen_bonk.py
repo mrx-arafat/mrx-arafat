@@ -7,7 +7,7 @@ import gen_hack as g, gen_kick as k
 from gen_hack import XB, B, HCSS, bubble, rain, wrap, Sheet, n, C
 tx = g._text
 C.update(jean="#4C86FF", jean2="#2F5FCB")
-LINE1, LINE2 = "Hacker. Builder.", "Part-time philosopher."
+LINE1, LINE2 = "Hacker by instinct. Builder by choice.", "Philosopher by 3 a.m."
 PACE = .87  # below 1 plays faster
 Z = 1.45   # the bug's size
 
@@ -108,13 +108,13 @@ def hero():
     defs += ('<linearGradient id="rg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".36" stop-color="#fff" stop-opacity=".2"/><stop offset=".55" stop-color="#fff" stop-opacity=".62"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient>'
              '<mask id="rm"><rect width="760" height="476" fill="url(#rg)"/></mask><linearGradient id="door" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="[[green]]" stop-opacity=".5"/><stop offset="1" stop-color="[[green]]" stop-opacity=".06"/></linearGradient>')
     L.append(r)
+    defs += '<linearGradient id="calm" x1="0" x2="0" y1="0" y2="1"><stop offset=".78" stop-color="[[bg]]" stop-opacity=".82"/><stop offset="1" stop-color="[[bg]]" stop-opacity="0"/></linearGradient>'
+    L.append('<rect x="1" y="1" width="758" height="232" fill="url(#calm)"/>')   # keeps the headline quiet
     a, w = tx(XB, "root@arafat:~#", 13, 30, 48, "green"); L.append(a)
     L.append(tx(B, "whoami", 13, 30 + w + 8, 48, "ink")[0]); L.append(tx(B, "Easin Arafat / appsec at Startise / builds TermStream and Yoke", 12, 30, 70, "muted")[0])
-    h1, _ = XB.outline(LINE1, 42, 28, 122, tracking=-.4); h2, hw = XB.outline(LINE2, 42, 28, 172, tracking=-.4)
-    defs += '<path id="h" d="%s"/><path id="h2" d="%s"/><clipPath id="s1"><path d="M0 92H760V104H0Z M0 146H760V157H0Z"/></clipPath><clipPath id="s2"><path d="M0 110H760V122H0Z M0 162H760V175H0Z"/></clipPath>' % (h1, h2)
-    L.append('<use href="#h" fill="[[ink]]"/><use href="#h2" fill="[[green]]"/><rect class="cur" x="%s" y="140" width="20" height="36" fill="[[green]]"/>' % n(28 + hw + 10))
-    for cls, col, d in [("gl1", "red", 1), ("gl2", "cyan", -1)]:
-        L.append('<g class="%s"><g clip-path="url(#s%s)"><rect y="88" width="760" height="90" fill="[[bg]]"/><g transform="translate(%d 0)" fill="[[%s]]"><use href="#h"/><use href="#h2"/></g><g transform="translate(%d 0)"><use href="#h" fill="[[ink]]"/><use href="#h2" fill="[[green]]"/></g></g></g>' % (cls, cls[-1], 9 * d, col, 5 * d))
+    h1, _ = XB.outline(LINE1, 31, 29, 116, tracking=-.4); h2, hw = XB.outline(LINE2, 31, 29, 158, tracking=-.4)
+    defs += '<path id="h" d="%s"/><path id="h2" d="%s"/>' % (h1, h2)
+    L.append('<use href="#h" fill="[[ink]]"/><use href="#h2" fill="[[green]]"/><rect class="cur" x="%s" y="134" width="15" height="27" fill="[[green]]"/>' % n(29 + hw + 9))
     P.append('<g transform="translate(%d %d)"><rect x="-38" y="-134" width="76" height="134" rx="4" fill="[[screen]]" stroke="[[line2]]" stroke-width="2"/><rect x="-31" y="-127" width="62" height="127" fill="url(#door)"/><path d="M-34 -158 h-6 v18 h6 M34 -158 h6 v18 h-6" fill="none" stroke="[[green]]" stroke-width="1.8"/></g>%s' % (DX, GY, tx(XB, "master", 13, DX, GY - 145, "green", "middle")[0]))
     P.append('<path d="M24 %d H736" stroke="[[line2]]" stroke-width="2.4" stroke-linecap="round"/>' % GY)
 
@@ -278,13 +278,10 @@ def hero():
 .leg{animation:leg .13s linear 1000 alternate}.alt{animation-direction:alternate-reverse}@keyframes leg{from{transform:translateX(-3px)}to{transform:translateX(3px)}}
 .beyes{animation:be 14s steps(1) 10}@keyframes be{0%,100%{transform:translate(0,0)}30%{transform:translate(1px,-3px)}39%{transform:translate(-2px,2px)}50%{transform:translate(2px,-3px)}62%{transform:translate(-1px,3.5px)}69%{transform:translate(2px,-3px)}}
 .cur{animation:cb 1.06s steps(1) 122}@keyframes cb{50%{opacity:0}}
-.gl1{opacity:0;animation:g1 7s steps(1) 20}.gl2{opacity:0;animation:g2 7s steps(1) 20}
-@keyframes g1{0%,100%{opacity:0}71%{opacity:1}71.4%{opacity:0}76.6%{opacity:1}78%{opacity:0}79%{opacity:1}80%{opacity:0}}
-@keyframes g2{0%,100%{opacity:0}71.4%{opacity:1}72%{opacity:0}77.4%{opacity:1}78.6%{opacity:0}79.4%{opacity:1}80.6%{opacity:0}}
 .heyes{animation:he 14s ease-in-out 10}@keyframes he{0%,15%{transform:translate(0,0)}22%,48%{transform:translate(-3px,3px)}55%,75%{transform:translate(-4px,0)}80%,95%{transform:translate(-4px,-2px)}100%{transform:translate(0,0)}}
 """
     css = re.sub(r'(\s)(14|7)s\b', lambda m: m[1] + n(float(m[2]) * PACE) + 's', css)
-    return wrap(W, H, "Easin Arafat: Hacker. Builder. Part-time philosopher.",
+    return wrap(W, H, "Easin Arafat: Hacker by instinct. Builder by choice. Philosopher by 3 a.m.",
         "A cartoon over falling hex code. A tiny bug in jeans labelled TESTED scurries in shouting done, done, done and holds up broken code. A hooded hacker bonks it with a keyboard in a burst of sparks, lifts it by the antennae and yanks its jeans off, revealing polka dot boxers. He says as I suspected and boots it off the screen. It shrinks to a twinkle in the sky, which asks for its pants back.",
         css, defs, "\n".join(L) + '<g class="%s">%s</g>' % (shake, "\n".join(P)))
 
@@ -300,7 +297,7 @@ def footer():
     L.append('<g transform="translate(610 %d) scale(.9)">%s</g>' % (GY, k.stand("", "", ang)))
     # the trophy
     L.append('<g transform="translate(706 %d)"><path d="M0 0 V-92 M-22 -92 H22" stroke="[[bot2]]" stroke-width="3" stroke-linecap="round"/><g transform="translate(0 -88)"><g class="sway"><g transform="translate(0 38) scale(1.3)">%s</g></g></g></g>' % (GY, PANTS))
-    L.append('<g class="%s">%s</g>' % (S.pop([(1.6, 3.2)], 176, GY - 118, 1), bubble("pants. please.", size=13, shift=50)))
+    L.append('<g class="%s">%s</g>' % (S.pop([(1.6, 3.2)], 176, GY - 118, 1), bubble("pant please.", size=13, shift=50)))
     L.append('<g class="%s">%s</g>' % (S.pop([(3.5, 5.0)], 562, GY - 138, 1), bubble("show me the tests.", "green", "onaccent", 13, shift=-70)))
     css = HCSS + rcss + S.css() + ".sway{animation:sway 1.4s ease-in-out 92 alternate}@keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}.wave{animation:wave .5s ease-in-out 256 alternate}@keyframes wave{to{transform:skewY(-10deg)}}"
     return wrap(W, H, "The bug wants its pants back", "A cartoon. The tiny bug pops out of a box labelled /dev/null waving a white flag and says pants, please. The hacker, with the jeans hung up beside him, says show me the tests. The bug ducks back down.",

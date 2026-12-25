@@ -1,5 +1,5 @@
 <p>
-<img src="assets/hacker.svg" width="100%" alt="Easin Arafat. Hacker. Builder. Part-time philosopher. A cartoon: a tiny bug in jeans labelled TESTED scurries in shouting done, done, done. A hooded hacker bonks it with a keyboard in a burst of sparks, holds it up and yanks its jeans off, revealing polka dot boxers. He says as I suspected and boots it off the screen. It shrinks to a twinkle in the sky, which asks for its pants back.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hacker.svg"><img src="assets/hacker.avif" width="100%" alt="Easin Arafat. Hacker by instinct. Builder by choice. Philosopher by 3 a.m. A cartoon: a tiny bug in jeans labelled TESTED scurries in shouting done, done, done. A hooded hacker bonks it with a keyboard in a burst of sparks, holds it up and yanks its jeans off, revealing polka dot boxers. He says as I suspected and boots it off the screen. It shrinks to a twinkle in the sky, which asks for its pants back."></picture>
 </p>
 
 I'm **Easin Arafat**, an Application Security Engineer at Startise, working on xCloud, who is building [TermStream](https://ts.arafatops.com) and [Yoke](https://github.com/mrx-arafat/yoke). I run a fleet of Claude Code and Codex agents for most of my engineering, and I build the tools that let me trust what it ships. If it cannot survive production, it does not get to impress me.
@@ -9,7 +9,7 @@ Nothing reaches `master` because an agent said so.
 ## Lies my agents told me
 
 <p>
-<img src="assets/wiretap.svg" width="100%" alt="A cartoon: a small robot with shifty eyes is wiretapped. It says CI is green, posted all five, exit code 0 and task complete. The trace spikes red every time and a light says lie.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/wiretap.svg"><img src="assets/wiretap.avif" width="100%" alt="A cartoon: a small robot with shifty eyes is wiretapped. It says CI is green, posted all five, exit code 0 and task complete. The trace spikes red every time and a light says lie."></picture>
 </p>
 
 | The report | The reality |
@@ -27,7 +27,7 @@ None of it is malice. It's a process grading its own homework. An agent's *done*
 ## TermStream is the best thing I've built.
 
 <p>
-<img src="assets/termstream.svg" width="100%" alt="A cartoon: a laptop linked to a server full of working robots closes and falls asleep. One robot says he's gone. Another says we're not. A phone rises beside the laptop, links to the server, and the third robot says he has a phone.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/termstream.svg"><img src="assets/termstream.avif" width="100%" alt="A cartoon: a laptop linked to a server full of working robots closes and falls asleep. One robot says he's gone. Another says we're not. A phone rises beside the laptop, links to the server, and the third robot says he has a phone."></picture>
 </p>
 
 **Close the laptop. The agents keep working.**
@@ -119,8 +119,8 @@ Bring a stubborn security problem, a tool that should exist, or an agent that sw
 [arafatops.com](https://www.arafatops.com) · [LinkedIn](https://www.linkedin.com/in/e4rafat) · [X](https://x.com/easinxarafat) · [TryHackMe](https://tryhackme.com/p/KingBOB) · [Patchstack](https://patchstack.com/database/researchers/c4d8ecc2-c599-4f6f-bfca-2d2d755117e8)
 
 <p>
-<img src="assets/stowaway.svg" width="100%" alt="A cartoon: the bug pops out of a box labelled /dev/null in its boxers, waving a white flag, and says pants, please. The hacker, with the jeans hung up beside him, says show me the tests.">
+<a href="assets/stowaway.svg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stowaway.svg"><img src="assets/stowaway.avif" width="100%" alt="A cartoon: the bug pops out of a box labelled /dev/null in its boxers, waving a white flag, and says pant please. The hacker, with the jeans hung up beside him, says show me the tests."></picture></a>
 </p>
 
 <sub>No agents were trusted in the making of this README. Several were used.</sub><br>
-<sub>The bug is still smuggling a flag. He's an SVG. Do what you do.</sub>
+<sub>The bug is still smuggling a flag. Click him, he's an SVG. Do what you do.</sub>

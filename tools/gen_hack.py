@@ -56,7 +56,7 @@ def rain(W, H, seed, op, step=44, mask=""):
 
 SCAN = ""
 def scan(W, H):
-    return '<path d="%s" fill="#000" fill-opacity=".17"/>' % "".join("M1 %dH%dV%dH1Z" % (y, W - 1, y + 1) for y in range(3, H - 2, 4))
+    return ""   # scanlines removed: crisper text, smaller files
 
 def hacker(angry="", eyes="heyes"):
     """Hooded operator behind a laptop. Origin: floor, centre of the desk."""
