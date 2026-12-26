@@ -16,10 +16,11 @@ ga.FONT_DIR = J
 B, XB = Mono("JBM-700.ttf"), Mono("JBM-800.ttf")
 gf.BOLD, gf.XBOLD = B, XB
 
-C = dict(gf.DARK, bg="#050907", screen="#07100B", line="#14261C", line2="#234534", ink="#E6F7EC", muted="#86AD97", faint="#5C806C",
-         green="#3DFF8B", soft="#8CFFBB", red="#FF4D5E", amber="#FFC44D", onaccent="#04140A", bot="#D3E9DB", bot2="#8DB29D", eye="#06100A",
-         suit="#1B2A22", suit2="#2A4034", paper="#06120B", grid="#12301F", bubble="#D3E9DB", onbubble="#06100A", canvas="#050907",
-         void="#010302", hood="#2F4A3C", hood2="#1D3026", cyan="#35D7FF")
+# GitHub's own dark colours; green is an accent only
+C = dict(gf.DARK, bg="#0D1117", screen="#151B23", line="#262C36", line2="#3D444D", ink="#F0F6FC", muted="#9198A1", faint="#656C76",
+         green="#3FB950", soft="#7EE787", red="#F85149", amber="#E3B341", onaccent="#04140A", bot="#D1D9E0", bot2="#9198A1", eye="#0D1117",
+         suit="#212830", suit2="#2A313C", paper="#0D1117", grid="#212830", bubble="#D1D9E0", onbubble="#0D1117", canvas="#0D1117",
+         void="#010409", hood="#3D444D", hood2="#262C36", cyan="#4493F8", rain="#9198A1")
 
 _text = gf.text
 SWAP = {"POLYGRAPH": "WIRETAP: AGENT-02", "BUSTED": "LIE", "YOUR SERVER": "root@your-server"}
@@ -49,7 +50,7 @@ def rain(W, H, seed, op, step=44, mask=""):
     for k, x in enumerate(range(12, W - 8, step)):
         x += rnd.randint(-9, 9); m, dur = rnd.randint(6, 9), rnd.uniform(4.5, 8.5)
         g = [B.outline(rnd.choice(HEX), 13, 0, -16 * q)[0] for q in range(m)]
-        parts = [(g[:1], "ink", op), (g[1:m // 2], "green", op * .62), (g[m // 2:], "green", op * .28)]
+        parts = [(g[:1], "green", op * 1.5), (g[1:m // 2], "rain", op * .62), (g[m // 2:], "rain", op * .3)]
         cols.append('<g transform="translate(%d 0)"><g class="r r%d">%s</g></g>' % (x, k, "".join('<path d="%s" fill="[[%s]]" fill-opacity="%s"/>' % ("".join(a), f, n(o)) for a, f, o in parts)))
         css.append(".r%d{transform:translateY(%dpx);animation-duration:%ss;animation-delay:-%ss;animation-iteration-count:%d}" % (k, rnd.randint(20, H), n(dur), n(rnd.uniform(0, dur)), round(130 / dur)))
     return defs, "\n".join(css), "".join(cols)
@@ -87,7 +88,7 @@ HCSS = """
 @keyframes bob{to{transform:translateY(-2.6px)}}
 @keyframes blink{0%,94%,100%{transform:scaleY(1)}96.5%{transform:scaleY(.12)}}
 """
-HALO = '<radialGradient id="halo"><stop offset="0" stop-color="[[green]]" stop-opacity=".34"/><stop offset="1" stop-color="[[green]]" stop-opacity="0"/></radialGradient>'
+HALO = '<radialGradient id="halo"><stop offset="0" stop-color="[[green]]" stop-opacity=".16"/><stop offset="1" stop-color="[[green]]" stop-opacity="0"/></radialGradient>'
 RM = "\n@media (prefers-reduced-motion:reduce){*{animation:none!important}}\n"
 
 def wrap(W, H, title, desc, css, defs, body, comment=""):

@@ -1,5 +1,5 @@
 <p>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hacker.svg"><img src="assets/hacker.avif" width="100%" alt="Easin Arafat. Hacker by instinct. Builder by choice. Philosopher by 3 a.m. A cartoon: a tiny bug in jeans labelled TESTED scurries in shouting done, done, done. A hooded hacker bonks it with a keyboard in a burst of sparks, holds it up and yanks its jeans off, revealing polka dot boxers. He says as I suspected and boots it off the screen. It shrinks to a twinkle in the sky, which asks for its pants back."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/hacker.svg"><img src="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/hacker.avif" width="100%" alt="Easin Arafat. Hacker by instinct. Builder by choice. Philosopher by 3 a.m. A cartoon: a tiny bug in jeans labelled TESTED scurries in shouting done, done, done. A hooded hacker bonks it with a keyboard in a burst of sparks, holds it up and yanks its jeans off, revealing polka dot boxers. He says as I suspected and boots it off the screen. It shrinks to a twinkle in the sky, which asks for its pants back."></picture>
 </p>
 
 I'm **Easin Arafat**, an Application Security Engineer at Startise, working on xCloud, who is building [TermStream](https://ts.arafatops.com) and [Yoke](https://github.com/mrx-arafat/yoke). I run a fleet of Claude Code and Codex agents for most of my engineering, and I build the tools that let me trust what it ships. If it cannot survive production, it does not get to impress me.
@@ -9,7 +9,7 @@ Nothing reaches `master` because an agent said so.
 ## Lies my agents told me
 
 <p>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/wiretap.svg"><img src="assets/wiretap.avif" width="100%" alt="A cartoon: a small robot with shifty eyes is wiretapped. It says CI is green, posted all five, exit code 0 and task complete. The trace spikes red every time and a light says lie."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/wiretap.svg"><img src="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/wiretap.avif" width="100%" alt="A cartoon: a small robot with shifty eyes is wiretapped. It says CI is green, posted all five, exit code 0 and task complete. The trace spikes red every time and a light says lie."></picture>
 </p>
 
 | The report | The reality |
@@ -27,7 +27,7 @@ None of it is malice. It's a process grading its own homework. An agent's *done*
 ## TermStream is the best thing I've built.
 
 <p>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/termstream.svg"><img src="assets/termstream.avif" width="100%" alt="A cartoon: a laptop linked to a server full of working robots closes and falls asleep. One robot says he's gone. Another says we're not. A phone rises beside the laptop, links to the server, and the third robot says he has a phone."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/termstream.svg"><img src="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/termstream.avif" width="100%" loading="lazy" alt="A cartoon: a laptop linked to a server full of working robots closes and falls asleep. One robot says he's gone. Another says we're not. A phone rises beside the laptop, links to the server, and the third robot says he has a phone."></picture>
 </p>
 
 **Close the laptop. The agents keep working.**
@@ -53,24 +53,24 @@ More in the back: [Multi-Agent Orchestration](https://github.com/mrx-arafat/Mult
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.arafatops.com/blogs/engineering/lean-proof-self-signed-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/n-selfsigned-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/n-selfsigned-light.svg"><img src="assets/n-selfsigned-dark.svg" height="44" alt="85.1%"></picture></a><br>
+<a href="https://www.arafatops.com/blogs/engineering/lean-proof-self-signed-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-selfsigned-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-selfsigned-light.svg"><img src="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-selfsigned-dark.svg" height="44" alt="85.1%"></picture></a><br>
 of my agents' "done" claims had no passing check behind the final code. That's 377 of 443 in one month.<br>
 <sub><a href="https://www.arafatops.com/blogs/engineering/lean-proof-self-signed-audit">check my math</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://www.arafatops.com/blogs/engineering/git-worktree-merge-conflicts-parallel-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/n-conflicts-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/n-conflicts-light.svg"><img src="assets/n-conflicts-dark.svg" height="44" alt="499 of 507"></picture></a><br>
+<a href="https://www.arafatops.com/blogs/engineering/git-worktree-merge-conflicts-parallel-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-conflicts-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-conflicts-light.svg"><img src="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-conflicts-dark.svg" height="44" alt="499 of 507"></picture></a><br>
 merge conflicts weren't merges into main. I replayed 3,058 merges to find out where they hide.<br>
 <sub><a href="https://www.arafatops.com/blogs/engineering/git-worktree-merge-conflicts-parallel-agents">check my math</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.arafatops.com/blogs/engineering/how-many-parallel-agents-one-person-can-review"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/n-review-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/n-review-light.svg"><img src="assets/n-review-dark.svg" height="44" alt="2 to 3"></picture></a><br>
+<a href="https://www.arafatops.com/blogs/engineering/how-many-parallel-agents-one-person-can-review"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-review-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-review-light.svg"><img src="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-review-dark.svg" height="44" alt="2 to 3"></picture></a><br>
 agents can wait on me before my answers slow by half. I can run eight. I can't review eight.<br>
 <sub><a href="https://www.arafatops.com/blogs/engineering/how-many-parallel-agents-one-person-can-review">check my math</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://www.arafatops.com/blogs/engineering/claude-code-json-schema-required-field-verdict"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/n-judge-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/n-judge-light.svg"><img src="assets/n-judge-dark.svg" height="44" alt="14 of 15"></picture></a><br>
+<a href="https://www.arafatops.com/blogs/engineering/claude-code-json-schema-required-field-verdict"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-judge-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-judge-light.svg"><img src="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/n-judge-dark.svg" height="44" alt="14 of 15"></picture></a><br>
 times a Claude judge passed a test report I made up, once the schema demanded an exit code. With <code>null</code> allowed: 1 of 15.<br>
 <sub><a href="https://www.arafatops.com/blogs/engineering/claude-code-json-schema-required-field-verdict">check my math</a></sub>
 </td>
@@ -119,7 +119,7 @@ Bring a stubborn security problem, a tool that should exist, or an agent that sw
 [arafatops.com](https://www.arafatops.com) · [LinkedIn](https://www.linkedin.com/in/e4rafat) · [X](https://x.com/easinxarafat) · [TryHackMe](https://tryhackme.com/p/KingBOB) · [Patchstack](https://patchstack.com/database/researchers/c4d8ecc2-c599-4f6f-bfca-2d2d755117e8)
 
 <p>
-<a href="assets/stowaway.svg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stowaway.svg"><img src="assets/stowaway.avif" width="100%" alt="A cartoon: the bug pops out of a box labelled /dev/null in its boxers, waving a white flag, and says pant please. The hacker, with the jeans hung up beside him, says show me the tests."></picture></a>
+<a href="assets/stowaway.svg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/stowaway.svg"><img src="https://raw.githubusercontent.com/mrx-arafat/mrx-arafat/main/assets/stowaway.avif" width="100%" loading="lazy" alt="A cartoon: the bug pops out of a box labelled /dev/null in its boxers, waving a white flag, and says pant please. The hacker, with the jeans hung up beside him, says show me the tests."></picture></a>
 </p>
 
 <sub>No agents were trusted in the making of this README. Several were used.</sub><br>
